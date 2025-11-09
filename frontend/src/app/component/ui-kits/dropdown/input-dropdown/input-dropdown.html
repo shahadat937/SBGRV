@@ -1,0 +1,37 @@
+<div class="card input-with-card">
+  <div class="card-header pb-0 card-no-border">
+    <h3>With Input Type</h3>
+    <p class="mt-1 mb-0">Use the checkbox using dropdown.<code>(type='checkbox'/'radio')</code>.</p>
+  </div>
+  <div class="card-body">
+    <div class="common-flex" ngbDropdown>
+      <button class="btn btn-warning" type="button" ngbDropdownToggle>Inputs</button>
+      <ul class="dropdown-menu dropdown-block dropdown-wrapper default-border" ngbDropdownMenu>
+        <li class="p-0" ngbDropdownItem>
+          <div class="input-group rounded-0 border-0 shadow-none">
+            <div class="input-group-text">
+              <input
+                class="form-check-input mt-0"
+                type="checkbox"
+                value=""
+                aria-label="Checkbox for following text input"
+              />
+            </div>
+            <span>Default checkbox</span>
+          </div>
+          <div class="input-group rounded-0 border-0 shadow-none">
+            <div class="input-group-text">
+              <input
+                class="form-check-input mt-0"
+                type="radio"
+                value=""
+                aria-label="Radio button for following text input"
+              />
+            </div>
+            <span>Default radio</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>

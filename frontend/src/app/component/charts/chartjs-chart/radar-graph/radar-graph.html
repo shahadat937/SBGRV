@@ -1,0 +1,17 @@
+<div class="card">
+  <div class="card-header card-no-border pb-0">
+    <h3>Radar Graph</h3>
+  </div>
+  <div class="card-body">
+    <div class="chart-container chart-block">
+      <canvas
+        baseChart
+        class="chart"
+        [datasets]="radarGraphData"
+        [labels]="radarGraphLabels"
+        [options]="radarGraphOptions"
+        [type]="'radar'"
+      ></canvas>
+    </div>
+  </div>
+</div>

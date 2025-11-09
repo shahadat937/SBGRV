@@ -1,0 +1,28 @@
+<div class="card">
+  <div class="card-header pb-0 card-no-border">
+    <h3>Variations Of Left Ribbons</h3>
+    <p class="mt-1 mb-0">
+      Use the class of
+      <code>.ribbon-*</code
+      >[ribbon-space-bottom/ribbon-clip/ribbon-vertical-left/ribbon-bookmark/ribbon-clip-bottom/ribbon-vertical-left]
+      through create ribbons and all ribbon colors are available.<code>[.ribbon-*] </code>
+    </p>
+  </div>
+  <div class="card-body">
+    <div class="row g-3">
+      @for (leftribbonsitem of leftRibbonsData; track leftribbonsitem) {
+        <div class="col-sm-6 col-xl-4">
+          <div class="{{ leftribbonsitem.class }}">
+            <div class="{{ leftribbonsitem.color }}">
+              @if (leftribbonsitem.icon) {
+                <i class="{{ leftribbonsitem.icon }}"></i>
+              }
+              {{ leftribbonsitem.info }}
+            </div>
+            <p [innerHTML]="leftribbonsitem.dis"></p>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</div>

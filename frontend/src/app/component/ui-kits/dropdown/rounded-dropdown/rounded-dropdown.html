@@ -1,0 +1,33 @@
+<div class="card">
+  <div class="card-header pb-0 card-no-border">
+    <h3>Rounded Dropdown</h3>
+    <p class="mt-1 mb-0">
+      When the<code>.show </code>class starts, dropdown appears. And <code>.rounded-pill</code> to
+      change rounded dropdowns.
+    </p>
+  </div>
+  <div class="card-body rtl-dropdown">
+    <div class="common-flex">
+      @for (roundeddropdownitem of roundedDropdownData; track roundeddropdownitem) {
+        <div class="btn-group" ngbDropdown>
+          <button
+            class="btn {{ roundeddropdownitem.class }}  rounded-pill dropdown-toggle"
+            type="button"
+            ngbDropdownToggle
+          >
+            {{ roundeddropdownitem.title }}
+          </button>
+          <ul class="dropdown-menu dropdown-block" ngbDropdownMenu>
+            @for (roundedData of roundeddropdownitem.item; track roundedData) {
+              <li>
+                <a class="dropdown-item" href="javascript:void(0)" ngbDropdownItem>{{
+                  roundedData.list
+                }}</a>
+              </li>
+            }
+          </ul>
+        </div>
+      }
+    </div>
+  </div>
+</div>

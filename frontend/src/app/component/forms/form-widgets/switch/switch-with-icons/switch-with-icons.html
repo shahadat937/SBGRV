@@ -1,0 +1,21 @@
+<div class="card">
+  <div class="card-header card-no-border pb-0">
+    <h3>Switch with Icons</h3>
+    <p class="mt-1 mb-0">
+      Use the<code>.icon-state</code> class through visible icons in switches.
+    </p>
+  </div>
+  <div class="card-body common-flex switch-wrapper icon-switch">
+    @for (item of IconsizeingData; track item) {
+      <div class="d-flex">
+        <label class="col-form-label m-r-10">{{ item.text }}</label>
+        <div class="flex-grow-1 {{ item.class }}">
+          <label class="switch">
+            <input type="checkbox" [checked]="item.value" [disabled]="item.disable" />
+            <span class="switch-state"></span>
+          </label>
+        </div>
+      </div>
+    }
+  </div>
+</div>

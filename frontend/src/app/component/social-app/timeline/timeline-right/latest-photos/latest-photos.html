@@ -1,0 +1,24 @@
+<div class="card" ngbAccordion [closeOthers]="true">
+  <span ngbAccordionItem [collapsed]="false">
+    <div class="card-header accordion" ngbAccordionHeader>
+      <h5 class="mb-0">
+        <button class="btn btn-link accordion-button" ngbAccordionButton>Latest Photos</button>
+      </h5>
+    </div>
+    <div class="collapse show" ngbAccordionCollapse>
+      <div class="photos filter-cards-view photo-list card-body" ngbAccordionBody>
+        <ng-template>
+          <ul class="common-flex latest-photos">
+            @for (images of latestPhotosData; track images) {
+              <li>
+                <div class="latest-post">
+                  <img class="img-fluid" alt="img" src="{{ images.image }}" />
+                </div>
+              </li>
+            }
+          </ul>
+        </ng-template>
+      </div>
+    </div>
+  </span>
+</div>

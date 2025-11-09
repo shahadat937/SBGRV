@@ -1,0 +1,67 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Angular build output
+/dist
+/tmp
+/out-tsc
+
+# Node dependencies
+/node_modules
+
+# IDEs and editors
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment files (keep secrets safe)
+src/environments/environment.*.ts
+
+# Logs
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+pnpm-debug.log
+*.log
+
+# Compiled output
+*.js
+*.map
+*.d.ts
+
+# Coverage reports
+/coverage
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Optional npm cache directory
+.npm
+
+# Local Angular CLI cache
+.angular/cache
+
+# Temporary files
+*.tmp
+*.temp
+
+# Output of Angular Universal (SSR)
+/server/main.js
+/server/main.map
+
+# VSCode test folder
+/.angular/test-output
+
+# Environment variable files
+.env
+.env.*
+
+# Package lock files (optional, if you use only yarn or pnpm)
+# Uncomment one if needed
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml

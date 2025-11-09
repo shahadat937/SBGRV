@@ -1,0 +1,20 @@
+<div class="card">
+  <div class="card">
+    <div class="card-header card-no-border pb-0">
+      <h3>Border color</h3>
+      <p class="mt-1 mb-0">
+        Use the <code>.b-*/.b-t-*/.b-b-*/.b-l-*/.b-r-* </code>class for borders.
+      </p>
+    </div>
+    <div class="card-body">
+      <div class="gradient-border">
+        @for (color of borderColorData; track color) {
+          <div class="helper-common-box">
+            <div class="helper-box {{ color.class }} border fill-wrapper"></div>
+            <span>{{ color.title }}</span>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</div>

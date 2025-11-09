@@ -1,0 +1,23 @@
+<div class="card">
+  <div class="card-header card-no-border pb-0">
+    <h3>Switch sizing</h3>
+    <p class="mt-1 mb-0">
+      Use the <code>.switch-sm</code> and <code>.switch-lg </code>class through defined switch
+      sizing.
+    </p>
+  </div>
+  <div class="card-body common-flex switch-wrapper switch-size">
+    @for (item of sizeingData; track item) {
+      <div class="d-flex">
+        <label class="col-form-label m-r-10">{{ item.text }}</label>
+        <div class="flex-grow-1 {{ item.class }}">
+          <label class="switch">
+            <input type="checkbox" [checked]="item.value" [disabled]="item.disable" /><span
+              class="switch-state"
+            ></span>
+          </label>
+        </div>
+      </div>
+    }
+  </div>
+</div>

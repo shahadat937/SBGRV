@@ -1,0 +1,38 @@
+<div class="card basic-with-border overflow-hidden">
+  <div class="card-header card-no-border">
+    <h3>Custom Table Color With Hover And Stripped</h3>
+    <p class="desc mb-0 mt-1">
+      <span>Use class</span
+      ><code
+        >table-hover, table-striped
+        table-*table-info,table-success,table-success,table-info,table-danger,table-primary,table-secondary,table-light,table-active</code
+      ><span>inside table element.</span>
+    </p>
+  </div>
+  <div class="table-responsive">
+    <table class="table table-striped bg-primary hover table-borderless">
+      <thead class="tbl-strip-thad-bdr">
+        <tr>
+          <th class="bg-primary" scope="col">Id</th>
+          <th class="bg-primary" scope="col">Film Title</th>
+          <th class="bg-primary" scope="col">Released</th>
+          <th class="bg-primary" scope="col">Studio</th>
+          <th class="bg-primary" scope="col">Budget</th>
+          <th class="bg-primary" scope="col">Domestic Gross</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (table of customhoverData; track table) {
+          <tr>
+            <th class="{{ table.class }}">{{ table.id }}</th>
+            <td class="{{ table.class }}">{{ table.title }}</td>
+            <td class="{{ table.class }}">{{ table.released }}</td>
+            <td class="{{ table.class }}">{{ table.studio }}</td>
+            <td class="{{ table.class }}">{{ table.budget }}</td>
+            <td class="{{ table.class }}">{{ table.domesticgross }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</div>

@@ -1,0 +1,6 @@
+@SBGRV.API_HostAddress = http://localhost:5057
+
+GET {{SBGRV.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,32 @@
+<div class="card">
+  <div class="card-header card-no-border pb-0">
+    <h3>Popover offset</h3>
+    <p class="mt-1 mb-0">To add the offset for popover using <code> data-bs-offset="*".</code></p>
+  </div>
+  <div class="card-body common-flex popover-wrapper">
+    <button
+      class="btn btn-secondary mb-0 me-0"
+      type="button"
+      offset="50,0"
+      show="5000"
+      popoverTitle="Popover title"
+      ngbPopover="And here's some amazing content. It's very engaging. Right?"
+      data-kt-initialized="1"
+      placement="end"
+    >
+      Popover offset 50
+    </button>
+    <button
+      class="example-popover btn btn-dark mb-0 me-0"
+      type="button"
+      offset="-50,0"
+      placement="start"
+      popoverTitle="Popover On Left"
+      ngbPopover="Popovers are opt-in for effectiveness causes, in this 
+            way you have to initialize them
+            yourself."
+    >
+      Popover offset -50
+    </button>
+  </div>
+</div>

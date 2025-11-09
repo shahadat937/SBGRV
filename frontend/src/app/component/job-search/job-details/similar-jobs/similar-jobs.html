@@ -1,0 +1,67 @@
+<div class="row">
+  @for (data of jobCardsData | slice: 0 : 4; track data) {
+    <div class="col-xl-6 box-col-6">
+      <div class="card height_equal">
+        <div class="job-search">
+          <div class="card-body">
+            <div class="d-flex">
+              <img class="img-40 img-fluid m-r-20" src="{{ data.image }}" alt="" />
+              <div class="flex-grow-1">
+                <h5 class="f-w-700">
+                  <a href="javascript:void(0)">{{ data.title }}</a>
+                  @if (data.tagTitle) {
+                    <span class="badge badge-primary pull-right">New</span>
+                  } @else {
+                    <span class="pull-right">{{ data.time }}</span>
+                  }
+                </h5>
+                <p>
+                  {{ data.subTitle }}
+                  <span>
+                    <ngb-rating class="font-secondary" [rate]="data.rating" />
+                  </span>
+                </p>
+              </div>
+            </div>
+            <p>{{ data.desc }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  }
+  <div class="col-xl-12">
+    <div class="card">
+      <div class="job-search">
+        <div class="card-body">
+          <div class="d-flex">
+            <img class="img-40 img-fluid m-r-20" src="assets/images/job-search/3.jpg" alt="" />
+            <div class="flex-grow-1 w-100">
+              <div>
+                <h5>
+                  <a class="f-w-700" href="javascript:void(0)">Senior UX designer</a>
+                  <span class="pull-right">5 days ago</span>
+                </h5>
+              </div>
+              <p>
+                Sutherland <span>Lelystad, Netherlands</span>
+                <span>
+                  <i class="fa-solid fa-star font-secondary"></i>
+                  <i class="fa-solid fa-star font-secondary"> </i>
+                  <i class="fa-solid fa-star font-secondary"> </i>
+                  <i class="fa-solid fa-star font-secondary"> </i>
+                  <i class="fa-solid fa-star font-secondary"> </i>
+                </span>
+              </p>
+            </div>
+          </div>
+          <p>
+            Woody equal ask saw sir weeks aware decay. Entrance prospect removing we packages
+            strictly is no smallest he. For hopes may chief get hours day rooms. Oh no turned behind
+            polite piqued enough at. Forbade few through inquiry blushes you. Cousin no itself
+            eldest it in dinner latter missed no.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

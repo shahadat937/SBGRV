@@ -1,0 +1,41 @@
+<div class="card">
+  <div class="card-header card-no-border pb-0">
+    <div class="header-top">
+      <h3>Latest Activity</h3>
+      <div class="dropdown icon-dropdown" (clickOutside)="clickOutside()">
+        <button class="btn" id="userdropdown4" type="button" (click)="open()">
+          <i class="fa-solid fa-ellipsis"></i>
+        </button>
+        <div class="dropdown-menu dropdown-menu-end" [class.show]="show">
+          <a class="dropdown-item" href="javascript:void(0)">Weekly</a>
+          <a class="dropdown-item" href="javascript:void(0)">Monthly</a>
+          <a class="dropdown-item" href="javascript:void(0)">Yearly</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="card-body latest-activity">
+    <ul>
+      @for (data of letestActivity; track data) {
+        <li class="d-flex align-items-center gap-2">
+          <div class="flex-shrink-0 bg-light-{{ data.class }} border-light-{{ data.class }}">
+            <svg class="stroke-icon stroke-{{ data.class }}">
+              <use attr.xlink:href="assets/svg/icon-sprite.svg#{{ data.icon }}"></use>
+            </svg>
+          </div>
+          <div class="flex-grow-1">
+            <a [routerLink]="['/ecommerce/product-page']">
+              <h6>{{ data.title }}</h6>
+            </a>
+            <p>{{ data.des }}</p>
+          </div>
+          @if (data.hours) {
+            <span>{{ data.hours }} hours</span>
+          } @else {
+            <span>{{ data.date }}</span>
+          }
+        </li>
+      }
+    </ul>
+  </div>
+</div>

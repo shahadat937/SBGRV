@@ -1,0 +1,17 @@
+<div class="card">
+  <div class="card-header card-no-border pb-0">
+    <h3>Disabled outline switch</h3>
+    <p class="mt-1 mb-0">Use the <code>.switch-outline </code> class through created outline.</p>
+  </div>
+  <div class="card-body common-flex">
+    @for (item of disableoutline; track item) {
+      <div class="d-flex">
+        <div class="flex-grow-1 text-end icon-state switch-outline">
+          <label class="switch mb-0">
+            <input type="checkbox" /><span class="switch-state bg-{{ item.class }}"></span>
+          </label>
+        </div>
+      </div>
+    }
+  </div>
+</div>

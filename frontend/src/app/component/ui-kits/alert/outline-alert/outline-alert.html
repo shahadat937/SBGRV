@@ -1,0 +1,18 @@
+<div class="card">
+  <div class="card-header card-no-border pb-0">
+    <h3>Outline Alert</h3>
+    <p class="mt-1 mb-0">
+      Use the <code>.border-* </code>utility class to quickly provide matching border and
+      border-width within any alert.
+    </p>
+  </div>
+  <div class="card-body">
+    @for (outlineitem of outlinealertData; track outlineitem) {
+      <div class="alert {{ outlineitem.class }}">
+        <app-feather-icon [icon]="outlineitem.icon" />
+        <p [innerHTML]="outlineitem.text"></p>
+        <button class="btn-close" type="button" (click)="close(outlineitem)"></button>
+      </div>
+    }
+  </div>
+</div>

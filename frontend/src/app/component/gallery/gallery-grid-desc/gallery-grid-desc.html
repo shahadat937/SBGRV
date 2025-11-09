@@ -1,0 +1,25 @@
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-sm-12">
+      <div class="card gallery-grid">
+        <div class="my-gallery card-body row gallery-with-description mb-0" itemscope="" gallerize>
+          @for (imgData of galleryGrid; track imgData) {
+            <figure class="col-xl-3 col-sm-6">
+              <div class="my-gallery pswp-gallery">
+                <div class="pswp-gallery__item" itemprop="associatedMedia">
+                  <a href="javascript:void(0)" itemprop="contentUrl">
+                    <img [src]="imgData.srcUrl" style="width: 100%" alt />
+                    <div class="caption">
+                      <h4>{{ imgData.title }}</h4>
+                      <p>{{ imgData.text }}</p>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </figure>
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

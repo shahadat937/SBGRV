@@ -1,0 +1,20 @@
+<div class="card">
+  <div class="card-header pb-0 card-no-border">
+    <h3>Shapes</h3>
+    <p class="desc mb-0 mt-1">
+      <span>Using</span><code>.b-r-* (15/25/30/35)</code
+      ><span>class you can set shape of avatar.</span>
+    </p>
+  </div>
+  <div class="card-body">
+    <div class="avatar-showcase">
+      <div class="avatars">
+        @for (shapesitem of shapesData; track shapesitem) {
+          <div class="avatar">
+            <img class="{{ shapesitem.class }}" src="{{ shapesitem.Image }}" alt="shapesimg" />
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</div>

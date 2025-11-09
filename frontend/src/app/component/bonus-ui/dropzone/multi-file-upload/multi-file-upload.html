@@ -1,0 +1,19 @@
+<div class="card">
+  <div class="card-header card-no-border pb-0">
+    <h3>Multi File Upload</h3>
+    <p class="mt-1 mb-0">Use the<code>.dropzone </code> class through create upload files.</p>
+  </div>
+  <div class="card-body">
+    <form
+      class="dropzone dropzone-secondary custom-dropzone customize-dropzone"
+      id="multiFileUpload"
+    >
+      <dropzone
+        [config]="Config"
+        (error)="onUploadError($event)"
+        (success)="onUploadSuccess($event)"
+        [message]="text"
+      />
+    </form>
+  </div>
+</div>

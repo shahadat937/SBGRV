@@ -1,0 +1,28 @@
+<div class="card">
+  <div class="card-header card-no-border pb-0">
+    <h3>Custom Content Lists</h3>
+    <p class="mt-1 mb-0">
+      Use the<code>.list-group-item</code> through make custom design of all lists.
+    </p>
+  </div>
+  <div class="card-body">
+    <div class="list-group main-lists-content">
+      @for (customcontantitem of customcontentData; track customcontantitem) {
+        <a class="list-group-item list-group-item-action {{ customcontantitem.class }}">
+          <div class="d-flex w-100 justify-content-between align-items-center">
+            <div class="list-wrapper">
+              <img class="list-img" src="{{ customcontantitem.img }}" alt="profile" />
+              <div class="list-content">
+                <h6>{{ customcontantitem.name }}</h6>
+                <p class="custom-color">{{ customcontantitem.email }}</p>
+              </div>
+            </div>
+            <small>{{ customcontantitem.time }}</small>
+          </div>
+          <p class="mb-1 custom-color">{{ customcontantitem.contant }}</p>
+          <small>{{ customcontantitem.follwer }}</small>
+        </a>
+      }
+    </div>
+  </div>
+</div>

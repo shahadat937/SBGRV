@@ -1,0 +1,30 @@
+<div class="container-fluid p-0">
+  <div class="row m-0">
+    <div
+      class="col-xl-7 login_bs_validation p-0"
+      style="
+        background-image: url('assets/images/login/1.jpg');
+        background-size: cover;
+        background-position: center center;
+        display: block;
+      "
+    ></div>
+    <div class="col-xl-5 p-0">
+      <div class="login-card login-dark login-bg">
+        <div>
+          <div>
+            <a class="logo" [routerLink]="['/dashboard/default']">
+              <img
+                class="img-fluid for-light m-auto"
+                src="assets/images/logo/logo1.png"
+                alt="looginpage"
+              />
+              <img class="for-dark m-auto" src="assets/images/logo/logo-dark.png" alt="logo" />
+            </a>
+          </div>
+          <app-common-register-form [center]="false" />
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

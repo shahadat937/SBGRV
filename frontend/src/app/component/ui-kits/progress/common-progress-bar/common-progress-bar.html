@@ -1,0 +1,29 @@
+@for (basicitem of data(); track basicitem) {
+  <div class="card">
+    <div class="card-header card-no-border pb-0">
+      <h3>{{ basicitem.mainTitle }}</h3>
+      <p class="desc mb-0 mt-1" [innerHTML]="basicitem.title"></p>
+    </div>
+    <div class="card-body progress-showcase">
+      <div class="row">
+        <div class="col">
+          @for (progessbaritem of basicitem.item; track progessbaritem) {
+            <div class="progress">
+              <div
+                class="{{ progessbaritem.class }}"
+                [ngStyle]="{ width: progessbaritem.value }"
+                aria-valuenow=" 0"
+                aria-valuemin="0"
+                aria-valuemax="100"
+              >
+                @if (progessbaritem.percentage) {
+                  {{ progessbaritem.percentage }}
+                }
+              </div>
+            </div>
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+}

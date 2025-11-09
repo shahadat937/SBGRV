@@ -1,0 +1,38 @@
+<div>
+  <h6 class="mb-2 f-w-700">About 12,120 results (0.50 seconds)</h6>
+  <div class="my-gallery row gallery-with-description gap-0" itemscope="" gallerize>
+    @for (img of photosData; track img) {
+      <div class="col-xl-3 col-sm-6">
+        <div class="my-gallery pswp-gallery">
+          <div class="pswp-gallery__item">
+            <a>
+              <img [src]="img.srcUrl" alt="Demo image 1" />
+              <div class="caption">
+                <h4>Portfolio Title</h4>
+                <p>
+                  is simply dummy text of the printing and typesetting industry. Lorem Ipsum has
+                  been the industry's standard dummy.
+                </p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>
+<div class="m-t-30">
+  <nav aria-label="...">
+    <ul class="pagination pagination-primary pagination-border-primary mt-4">
+      <li class="page-item disabled">
+        <a class="page-link" href="javascript:void(0)">Previous</a>
+      </li>
+      <li class="page-item"><a class="page-link" href="javascript:void(0)">1</a></li>
+      <li class="page-item active">
+        <a class="page-link" href="javascript:void(0)">2 <span class="sr-only">(current)</span></a>
+      </li>
+      <li class="page-item"><a class="page-link" href="javascript:void(0)">3</a></li>
+      <li class="page-item"><a class="page-link" href="javascript:void(0)">Next</a></li>
+    </ul>
+  </nav>
+</div>
